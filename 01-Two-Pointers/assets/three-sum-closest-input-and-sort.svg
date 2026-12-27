@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+  <rect width="900" height="330" rx="18" fill="#f7f9fc"/>
+  <text x="40" y="48" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#172033">1. Sort the input and initialize the best sum</text>
+  <text x="40" y="82" font-family="Arial, sans-serif" font-size="16" fill="#526078">Target = 1  |  We want three distinct indices whose sum minimizes |sum - target|</text>
+
+  <!-- Unsorted input -->
+  <text x="195" y="122" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#475569" text-anchor="middle">Unsorted input</text>
+  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle">
+    <rect x="40" y="138" width="70" height="58" rx="10" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+    <text x="75" y="175" fill="#172033">-1</text>
+    <rect x="120" y="138" width="70" height="58" rx="10" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+    <text x="155" y="175" fill="#172033">2</text>
+    <rect x="200" y="138" width="70" height="58" rx="10" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+    <text x="235" y="175" fill="#172033">1</text>
+    <rect x="280" y="138" width="70" height="58" rx="10" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+    <text x="315" y="175" fill="#172033">-4</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="75" y="216">0</text>
+    <text x="155" y="216">1</text>
+    <text x="235" y="216">2</text>
+    <text x="315" y="216">3</text>
+  </g>
+
+  <!-- Sort arrow -->
+  <path d="M378 167 H470" stroke="#4776b8" stroke-width="3" fill="none"/>
+  <path d="M458 157 L472 167 L458 177" stroke="#4776b8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="424" y="152" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4776b8" text-anchor="middle">Arrays.sort</text>
+
+  <!-- Sorted array -->
+  <text x="655" y="122" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#475569" text-anchor="middle">Sorted array (ascending)</text>
+  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle">
+    <rect x="500" y="138" width="70" height="58" rx="10" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+    <text x="535" y="175" fill="#172033">-4</text>
+    <rect x="580" y="138" width="70" height="58" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="615" y="175" fill="#172033">-1</text>
+    <rect x="660" y="138" width="70" height="58" rx="10" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+    <text x="695" y="175" fill="#172033">1</text>
+    <rect x="740" y="138" width="70" height="58" rx="10" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/>
+    <text x="775" y="175" fill="#172033">2</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="535" y="216">0</text>
+    <text x="615" y="216">1</text>
+    <text x="695" y="216">2</text>
+    <text x="775" y="216">3</text>
+  </g>
+
+  <!-- Initial baseline bracket -->
+  <path d="M510 228 V242 H720 V228" stroke="#0f766e" stroke-width="2" fill="none"/>
+  <rect x="460" y="248" width="310" height="36" rx="8" fill="#e6fffa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="615" y="271" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">initial closest = -4 + (-1) + 1 = -4</text>
+
+  <!-- Footer note -->
+  <text x="40" y="310" font-family="Arial, sans-serif" font-size="15" fill="#526078">Sorting enables monotonic pointer moves: increasing left raises the sum, decreasing right lowers it.</text>
+</svg>

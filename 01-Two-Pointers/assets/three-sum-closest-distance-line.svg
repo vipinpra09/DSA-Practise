@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="315" viewBox="0 0 900 315">
+  <rect width="900" height="315" rx="18" fill="#f7f9fc"/>
+  <text x="40" y="46" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#172033">3. Compare candidates by absolute distance |sum - target|</text>
+  <text x="40" y="76" font-family="Arial, sans-serif" font-size="16" fill="#526078">A sum slightly above target beats a sum farther below target</text>
+
+  <!-- Number line axis: -5 to 3, 1 unit = 90px, origin x=100 at -5 => x(v) = 100 + (v + 5) * 90 -->
+  <!-- -5:100, -4:190, -3:280, -2:370, -1:460, 0:550, 1:640, 2:730, 3:820 -->
+  <line x1="75" y1="185" x2="845" y2="185" stroke="#475569" stroke-width="3"/>
+  <polygon points="845,185 833,178 833,192" fill="#475569"/>
+  <polygon points="75,185 87,178 87,192" fill="#475569"/>
+
+  <!-- Ticks and labels -->
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="100" y1="178" x2="100" y2="192"/>
+    <line x1="190" y1="178" x2="190" y2="192"/>
+    <line x1="280" y1="178" x2="280" y2="192"/>
+    <line x1="370" y1="178" x2="370" y2="192"/>
+    <line x1="460" y1="178" x2="460" y2="192"/>
+    <line x1="550" y1="178" x2="550" y2="192"/>
+    <line x1="640" y1="178" x2="640" y2="192"/>
+    <line x1="730" y1="178" x2="730" y2="192"/>
+    <line x1="820" y1="178" x2="820" y2="192"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#334155" text-anchor="middle">
+    <text x="100" y="212">-5</text>
+    <text x="190" y="212">-4</text>
+    <text x="280" y="212">-3</text>
+    <text x="370" y="212">-2</text>
+    <text x="460" y="212">-1</text>
+    <text x="550" y="212">0</text>
+    <text x="640" y="212" font-weight="bold" fill="#b91c1c">1</text>
+    <text x="730" y="212" font-weight="bold" fill="#15803d">2</text>
+    <text x="820" y="212">3</text>
+  </g>
+
+  <!-- Target marker at 1 (x=640) -->
+  <line x1="640" y1="112" x2="640" y2="185" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <rect x="588" y="92" width="104" height="28" rx="14" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="640" y="111" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle">target = 1</text>
+
+  <!-- Distance bars below axis -->
+  <!-- -4 to 1 (dist 5) -->
+  <line x1="190" y1="264" x2="640" y2="264" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="190" cy="264" r="4" fill="#64748b"/>
+  <text x="415" y="257" font-family="Arial, sans-serif" font-size="13" fill="#475569" text-anchor="middle">|-4 - 1| = 5  (initial)</text>
+
+  <!-- -3 to 1 (dist 4) -->
+  <line x1="280" y1="242" x2="640" y2="242" stroke="#60a5fa" stroke-width="3"/>
+  <circle cx="280" cy="242" r="4" fill="#2563eb"/>
+  <text x="460" y="236" font-family="Arial, sans-serif" font-size="13" fill="#1d4ed8" text-anchor="middle">|-3 - 1| = 4  (pass 1, step 1)</text>
+
+  <!-- -1 to 1 (dist 2) -->
+  <line x1="460" y1="158" x2="640" y2="158" stroke="#3b82f6" stroke-width="3"/>
+  <circle cx="460" cy="158" r="4" fill="#1d4ed8"/>
+  <text x="550" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1d4ed8" text-anchor="middle">|-1 - 1| = 2</text>
+
+  <!-- 2 to 1 (dist 1) WINNER -->
+  <line x1="640" y1="158" x2="730" y2="158" stroke="#16a34a" stroke-width="4"/>
+  <circle cx="730" cy="158" r="5" fill="#15803d"/>
+  <text x="685" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#15803d" text-anchor="middle">|2 - 1| = 1</text>
+
+  <!-- Candidate points on axis -->
+  <circle cx="190" cy="185" r="7" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <circle cx="280" cy="185" r="7" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="460" cy="185" r="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="640" cy="185" r="7" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <circle cx="730" cy="185" r="9" fill="#22c55e" stroke="#14532d" stroke-width="2.5"/>
+
+  <!-- Winner callout -->
+  <rect x="706" y="102" width="164" height="36" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="788" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#14532d" text-anchor="middle">Closest sum = 2</text>
+  <line x1="752" y1="138" x2="734" y2="175" stroke="#16a34a" stroke-width="2"/>
+
+  <!-- Footer -->
+  <text x="40" y="298" font-family="Arial, sans-serif" font-size="15" fill="#526078">Result returned: 2 (from triplet -1 + 1 + 2 = 2), since distance 1 &lt; 2 &lt; 4 &lt; 5.</text>
+</svg>
