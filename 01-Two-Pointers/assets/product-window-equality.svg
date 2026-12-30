@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 302" width="760" height="302" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="shr-arrow-l" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#7c3aed"/>
+    </marker>
+    <marker id="shr-arrow-r" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="shr-arrow-red" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="34" font-size="17" font-weight="700" fill="#0f172a">2. Equality Boundary Shrink — product == k MUST shrink</text>
+  <text x="30" y="54" font-size="12.5" fill="#475569">nums = [10, 5, 2, 6],  k = 100   |   Strict rule (product &lt; k): while (product &gt;= k) evicts nums[left]</text>
+
+  <text x="206" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">evict (&#xF7;10)</text>
+  <text x="380" y="76" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563eb">valid window [1..2] after shrink</text>
+  <rect x="268" y="84" width="224" height="88" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <text x="206" y="101" text-anchor="middle" font-size="11" fill="#dc2626" font-weight="600">i = 0</text>
+  <text x="322" y="101" text-anchor="middle" font-size="11" fill="#1d4ed8" font-weight="700">i = 1</text>
+  <text x="438" y="101" text-anchor="middle" font-size="11" fill="#0369a1" font-weight="700">i = 2</text>
+  <text x="554" y="101" text-anchor="middle" font-size="11" fill="#64748b">i = 3</text>
+
+  <rect x="162" y="110" width="88" height="52" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="206" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#991b1b">10</text>
+  <line x1="174" y1="118" x2="238" y2="154" stroke="#dc2626" stroke-width="1.8" opacity="0.55"/>
+
+  <rect x="278" y="110" width="88" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="322" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#1e3a8a">5</text>
+
+  <rect x="394" y="110" width="88" height="52" rx="8" fill="#dbeafe" stroke="#0284c7" stroke-width="2.2"/>
+  <text x="438" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#0c4a6e">2</text>
+
+  <rect x="510" y="110" width="88" height="52" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="554" y="143" text-anchor="middle" font-size="22" font-weight="600" fill="#64748b">6</text>
+
+  <text x="206" y="212" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b91c1c">old left = 0</text>
+  <line x1="236" y1="193" x2="290" y2="193" stroke="#dc2626" stroke-width="2" marker-end="url(#shr-arrow-red)"/>
+  <text x="263" y="186" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">left++</text>
+
+  <line x1="322" y1="196" x2="322" y2="177" stroke="#7c3aed" stroke-width="2" marker-end="url(#shr-arrow-l)"/>
+  <text x="322" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9">new left = 1</text>
+
+  <line x1="438" y1="196" x2="438" y2="177" stroke="#0284c7" stroke-width="2" marker-end="url(#shr-arrow-r)"/>
+  <text x="438" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">right = 2</text>
+
+  <rect x="30" y="227" width="700" height="28" rx="7" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="380" y="245" text-anchor="middle" font-size="12" font-weight="600" fill="#991b1b">BEFORE: [10, 5, 2]  &#x2192;  product = 10 &#xD7; 5 &#xD7; 2 = 100  &#x2192;  100 &gt;= 100 (NOT &lt; k!)  &#x2192;  divide by 10, left++</text>
+
+  <rect x="30" y="262" width="700" height="28" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="380" y="280" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">AFTER: [5, 2]  &#x2192;  product = 100 &#xF7; 10 = 10 &lt; 100 (valid!)  &#x2192;  add right - left + 1 = 2  |  count = 5</text>
+</svg>
